@@ -2,9 +2,14 @@
 layout: default
 title: Excel
 nav_order: 4
+has_children: true
 ---
 
 # Excel
+
+适合谁：办公人员、数据分析师、学生  
+难度：入门-中级  
+支持平台：Windows、macOS、网页版、iOS、Android
 
 ## 为什么推荐
 
@@ -29,9 +34,9 @@ Excel 是微软推出的电子表格软件，广泛用于数据录入、计算�
 
 为方便练习，提供已准备好的示例数据表，可直接下载用于跟随 VLOOKUP、数据透视表等页面的步骤操作：
 
-> [下载示例数据：excel-sample-data.csv]({{ site.baseurl }}/excel-sample-data.csv)
+> [下载示例数据（CSV）]({{ site.baseurl }}/excel-sample-data.csv) | [下载示例数据（Excel .xlsx）]({{ site.baseurl }}/excel-sample-data.xlsx)
 >
-> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` → 双击用 Excel 打开
+> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` 或 `.xlsx` → 双击用 Excel 打开
 
 ## 核心功能导航
 

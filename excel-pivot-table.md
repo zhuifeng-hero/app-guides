@@ -2,9 +2,14 @@
 layout: default
 title: 数据透视表
 nav_order: 6
+parent: Excel
 ---
 
 # 数据透视表
+
+适合谁：需要做数据汇总、报表的办公人员  
+难度：入门-中级  
+支持平台：Excel Windows、Excel macOS、Excel 网页版
 
 数据透视表（PivotTable）是 Excel 中用于快速汇总与分析大量数据的强大工具。无需编写复杂公式，通过拖拽字段即可实现分类汇总、计数、求和、平均值等多维统计。
 
@@ -12,9 +17,9 @@ nav_order: 6
 
 使用与 VLOOKUP 相同的示例表格，可直接下载后在 Excel 中打开，跟随本页面步骤操作：
 
-> [下载示例数据：excel-sample-data.csv]({{ site.baseurl }}/excel-sample-data.csv)
+> [下载示例数据（CSV）]({{ site.baseurl }}/excel-sample-data.csv) | [下载示例数据（Excel .xlsx）]({{ site.baseurl }}/excel-sample-data.xlsx)
 >
-> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` → 双击用 Excel 打开
+> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` 或 `.xlsx` → 双击用 Excel 打开
 
 示例数据预览（用于创建透视表）：
 
@@ -132,4 +137,4 @@ nav_order: 6
 - 数据透视表不会自动更新，源数据增删改后需手动刷新
 - 透视表基于源数据快照生成，若源数据量极大，建议先将数据设为“表格”（插入 → 表格 / `Ctrl + T`），再创建透视表，这样新增数据会自动纳入范围
 
-[返回 Excel 总览]({{ site.baseurl }}/excel/)
+[返回 Excel 总览]({% link excel.md %})

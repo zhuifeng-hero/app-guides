@@ -2,9 +2,14 @@
 layout: default
 title: VLOOKUP 函数
 nav_order: 5
+parent: Excel
 ---
 
 # VLOOKUP 函数
+
+适合谁：需要做数据匹配、引用的办公人员  
+难度：入门  
+支持平台：Excel Windows、Excel macOS、Excel 网页版
 
 VLOOKUP（“Vertical Lookup”，纵向查找）是 Excel 最常用的查找引用函数之一，用于在表格的第一列查找指定值，并返回同一行中另一列的内容。
 
@@ -12,9 +17,9 @@ VLOOKUP（“Vertical Lookup”，纵向查找）是 Excel 最常用的查找引
 
 下方提供已准备好的示例表格，可直接下载后在 Excel 中打开，跟随本页面步骤操作：
 
-> [下载示例数据：excel-sample-data.csv]({{ site.baseurl }}/excel-sample-data.csv)
+> [下载示例数据（CSV）]({{ site.baseurl }}/excel-sample-data.csv) | [下载示例数据（Excel .xlsx）]({{ site.baseurl }}/excel-sample-data.xlsx)
 >
-> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` → 双击用 Excel 打开
+> **使用方法**：右键链接 → “另存为链接” → 保存为 `.csv` 或 `.xlsx` → 双击用 Excel 打开
 
 示例数据预览：
 
@@ -50,15 +55,7 @@ VLOOKUP（“Vertical Lookup”，纵向查找）是 Excel 最常用的查找引
 
 ### 步骤 1：选定结果单元格
 
-在空白单元格（例如 `H2`）中准备输入公式：
-
-```
-┌───┬───┬───┬───┬───┬───┬───┬───┐
-│   │   │   │   │   │   │ H │   │
-│   │   │   │   │   │   │───┤  ← 此处输入 VLOOKUP 公式
-│   │   │   │   │   │   │   │   │
-└───┴───┴───┴───┴───┴───┴───┴───┘
-```
+在空白单元格（例如 `H2`）中准备输入公式，该单元格将显示查找结果。
 
 ### 步骤 2：输入公式
 
@@ -129,4 +126,4 @@ VLOOKUP（“Vertical Lookup”，纵向查找）是 Excel 最常用的查找引
 | 插入/删除列 | 列号固定，调整范围后易出错 | 引用列本身，更稳定 |
 | 支持版本 | 所有版本 | Excel 365 / Excel 2021 及以上 |
 
-[返回 Excel 总览]({{ site.baseurl }}/excel/)
+[返回 Excel 总览]({% link excel.md %})
