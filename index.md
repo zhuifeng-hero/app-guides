@@ -12,3 +12,4 @@ nav_order: 1
 | --- | --- |
 | [沉浸式翻译 Immersive Translate](immersive-translate.md) | 网页与文档沉浸式双语对照翻译（翻译工具） |
 | [Obsidian](obsidian.md) | 本地优先的 Markdown 知识库与笔记（笔记工具） |
+| [Excel](excel.md) | 电子表格与数据分析（VLOOKUP、数据透视表、图表等）（办公软件） |
