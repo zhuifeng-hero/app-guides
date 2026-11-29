@@ -6,6 +6,10 @@ nav_order: 3
 
 # Obsidian
 
+适合谁：知识管理者、笔记用户、研究者  
+难度：入门-中级  
+支持平台：Windows、macOS、Linux、iOS、Android
+
 ## 为什么推荐
 
 - 本地 Markdown 文件存储，数据完全掌握在自己手中

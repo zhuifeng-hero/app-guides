@@ -6,6 +6,10 @@ nav_order: 2
 
 # 沉浸式翻译 Immersive Translate
 
+适合谁：需要阅读外语网页、文档的用户  
+难度：入门  
+支持平台：Chrome、Edge、Firefox 浏览器扩展；Windows、macOS 桌面端
+
 ## 为什么推荐
 
 - 支持网页、PDF、EPUB 等多种格式的沉浸式双语对照翻译
