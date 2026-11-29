@@ -5,3 +5,9 @@ plugins:
 search_enabled: true
 color_scheme: light
 lang: zh-CN
+heading_anchors: false
+back_to_top: true
+back_to_top_text: "回到顶部"
+footer_content: "© 2026 应用推荐与操作说明"
+search:
+  button: true

@@ -1,0 +1,26 @@
+// 自定义样式 - 应用推荐与操作说明站点
+
+// 全局字体
+body {
+  font-family: -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+// 正文行间距
+.main-content p,
+.main-content li {
+  line-height: 1.8;
+}
+
+// 表格优化：略小字体 + 横向滚动，避免手机上列被挤成竖排
+table {
+  font-size: 0.9em;
+  width: 100%;
+  overflow-x: auto;
+  display: block;
+}
+
+// 代码块在手机上可横向滚动
+.highlight,
+pre {
+  overflow-x: auto;
+}
