@@ -1,7 +1,7 @@
 ---
-layout: page
+layout: default
 title: Obsidian
-permalink: /obsidian/
+nav_order: 3
 ---
 
 # Obsidian
@@ -36,9 +36,9 @@ permalink: /obsidian/
 - 保存间隔：默认即可，确保实时写入磁盘
 - 文件排序：按修改时间或字母顺序
 
-## 注意事项
+> **注意**：库中所有内容为本地文件，请定期备份。
+{: .note }
 
-- 库中所有内容为本地文件，请定期备份
 - 社区插件由第三方开发，安装前注意权限与可信度
 - 同步时避免多设备同时编辑同一笔记，防止冲突
 

@@ -1,7 +1,7 @@
 ---
-layout: page
+layout: default
 title: 沉浸式翻译 Immersive Translate
-permalink: /immersive-translate/
+nav_order: 2
 ---
 
 # 沉浸式翻译 Immersive Translate
@@ -35,10 +35,10 @@ permalink: /immersive-translate/
 - 悬浮翻译：开启，鼠标悬停即译
 - 翻译快捷键：自定义为容易触达的组合键
 
-## 注意事项
+> **注意**：翻译涉及将页面内容发送到第三方服务，敏感页面建议关闭翻译。
+{: .warning }
 
 - 部分网站反爬机制可能导致翻译失败，可尝试切换翻译服务
-- 翻译涉及将页面内容发送到第三方服务，敏感页面建议关闭翻译
 - 免费额度有限，大批量翻译可能需要自备 API 密钥
 
 [返回应用列表]({{ site.baseurl }}/)
