@@ -1,4 +1,5 @@
 title: "应用推荐与操作说明"
+url: "https://mindkit.140103.xyz"
 remote_theme: just-the-docs/just-the-docs
 plugins:
   - jekyll-remote-theme
