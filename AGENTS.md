@@ -7,7 +7,7 @@ GitHub Pages 站点（Jekyll + just-the-docs，纯 Markdown），
 2. 根目录 CNAME 文件内容为 mindkit.140103.xyz，禁止删除、修改或覆盖
 3. 开始任何修改前先执行 git pull --rebase origin main，冲突时保留远程的 CNAME
 4. _config.yml 中 url 为 "https://mindkit.140103.xyz"，不要设置 baseurl
-5. 内部链接用 {% link xxx.md %}，不要写死 github.io 地址
+5. 内部链接用 `{% raw %}{% link xxx.md %}{% endraw %}`，不要写死 github.io 地址
 6. 不使用 git add .，只提交站点相关文件
 7. 新增应用页：复制现有应用页模板，front matter 用 layout: default，
    设置 nav_order，并在 index.md 表格加一行
