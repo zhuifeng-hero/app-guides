@@ -1,0 +1,15 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: CNAME must exist
+        run: |
+          test -f CNAME
+          grep -qx "mindkit.140103.xyz" CNAME
+      - name: No baseurl
+        run: "! grep -E '^baseurl:.*app-guides' _config.yml"
+      - name: No hardcoded github.io links
+        run: "! grep -rn 'zhuifeng-hero.github.io/app-guides' --include='*.md' ."
